@@ -112,38 +112,6 @@ export default function Home() {
       </section>
 
 
-      <section className="section section-work">
-        <div className="container">
-          <div className="heading-row">
-            <SectionHeading eyebrow="SELECTED WORK"
-             title={<>Good work speaks<br /><span className="muted-heading">for itself.</span></>}
-              text="A small look at the kind of digital experiences we love to make." 
-              />
-            <Link to="/work" className="text-link">View all projects <Arrow /></Link>
-          </div>
-
-          <div className="project-grid">
-            {projects.slice(0, 2).map((project) => (
-              <Link to="/work" className={`project-card ${project.className}`} key={project.name}>
-                <div className="project-visual">
-                  <div className="project-window">
-                    <div className="window-dots"><i></i><i></i><i></i></div>
-                    <span className="project-label">{project.type} / {project.year}</span>
-                    <strong>{project.label}</strong>
-                    <span className="project-window-foot">A DIGITAL EXPERIENCE ↗</span>
-                  </div>
-                </div>
-            
-                <div className="project-meta">
-                  <div>
-                    <h3>{project.name}</h3><p>{project.description}</p>
-                   </div><span className="project-arrow">↗</span>
-                  </div>
-              </Link>
-            ))}
-          </div>
-        </div>
-      </section>
 
       <section className="section stats-section">
         <div className="container stats-grid">

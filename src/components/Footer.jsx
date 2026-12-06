@@ -13,7 +13,7 @@ export default function Footer() {
             <p className="footer-note">Good websites make good businesses<br />easier to discover.</p>
              <div className="icons">
                 
-               <a href="https://www.instagram.com/__anonymous_ox"
+               <a href="https://www.instagram.com/_pixelcraft.in"
                target="_blank" rel="noopener noreferrer">
                <i class="fa-brands fa-instagram"></i>
                </a>
@@ -28,7 +28,7 @@ export default function Footer() {
                <i class="fa-brands fa-square-linkedin"></i>
                </a>
 
-               <a href="https://www.facebook.com/sumit-lodhi"
+               <a href="https://www.facebook.com/profile.php?id=100077549554788"
                target="_blank" rel="noopener noreferrer">
                <i class="fa-brands fa-facebook"></i>
                </a>
@@ -46,7 +46,6 @@ export default function Footer() {
           <span>© {new Date().getFullYear()} PixelCraft Studio</span>
           <div className="footer-links">
             <Link to="/services">Services</Link>
-            <Link to="/work">Work</Link>
             <Link to="/contact">Contact</Link>
           </div>
           <span>Designed with intention.</span>

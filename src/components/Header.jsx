@@ -6,7 +6,6 @@ import { WHATSAPP_URL } from "../utils.js";
 const links = [
   { to: "/", label: "Home" },
   { to: "/services", label: "Services" },
-  { to: "/work", label: "Our work" },
   { to: "/about", label: "About" },
   { to: "/contact", label: "Contact" },
 ];
